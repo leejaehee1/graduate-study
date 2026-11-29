@@ -9,7 +9,7 @@
 | 장 / 원본 강의 자료 | 주제 및 핵심 내용 | 수업 일자 |
 |---|---|:---:|
 | [Chapter 1. 인공지능 개요](./01-introduction.md)<br>`AI-ch01.pdf` | AI의 4가지 접근, Turing Test(6대 능력), Rational Agent, 역사 | 9월 1일 |
-| [Chapter 2. 지능형 에이전트](./02-intelligent-agents.md)<br>`AI-ch02.pdf` | 에이전트 함수 vs 프로그램, 합리성 4요소, PEAS, 환경 6유형, 4대 구조 | 9월 1일 |
+| [Chapter 2. 지능형 에이전트](./02-intelligent-agents.md)<br>`AI-ch02.pdf` | 에이전트 함수 vs 프로그램, 합리성 4요소, PEAS, 환경 6유형, 4대 구조 | 9월 8일 |
 | [Chapter 3. 탐색](./03-search.md)<br>`AI-ch03.pdf` | 문제 정의 4요소, 평가 4기준, 무정보 탐색, 휴리스틱 탐색(Greedy·A\*) | 9월 15일 |
 | [Chapter 7. 논리적 에이전트](./05-logical-agents.md)<br>`AI-ch07.pdf` | 지식 기반 에이전트(`Tell`/`Ask`), 웜푸스 세계, 명제 논리, 함의·도출, 건전성·완전성 | 10월 6일 |
 | [Chapter 8. 일차 논리 (First-Order Logic)](./07-first-order-logic.md)<br>`AI-ch08.pdf` | 객체·관계·함수, 존재론적·인식론적 개입, 모델과 해석, 한정사($\forall, \exists$), 상황 미적분 | 10월 27일 |
@@ -21,8 +21,8 @@
 
 | 회차 / 원본 실습 자료 | 주제 및 핵심 실습 내용 | 실습 일자 |
 |---|---|:---:|
-| [실무 프로젝트 1. Computer Vision과 Object Detection](./04-YOLO.md)<br>`20260921DPLR.pptx` · `0922실습.ipynb` | CNN·풀링, YOLO 구조, Bounding Box, IoU·mAP, 사전 학습 모델 객체 탐지 실습 | 9월 21일 ~ 9월 22일 |
-| [실무 프로젝트 2. YOLO 학습(Fine-tuning)과 응용](./06-YOLO-finetuning.md)<br>`20261012DPLR.pptx` · `1013실습.ipynb` | YOLO 데이터셋 구조, `data.yaml`, COCO8 전이 학습, 이미지·동영상·웹캠 실시간 탐지 | 10월 12일 ~ 10월 13일 |
+| [실무 프로젝트 1. Computer Vision과 Object Detection](./04-YOLO.md)<br>`20260921DPLR.pptx` · `0922실습.ipynb` | CNN·풀링, YOLO 구조, Bounding Box, IoU·mAP, 사전 학습 모델 객체 탐지 실습 | 9월 22일 |
+| [실무 프로젝트 2. YOLO 학습(Fine-tuning)과 응용](./06-YOLO-finetuning.md)<br>`20261012DPLR.pptx` · `1013실습.ipynb` | YOLO 데이터셋 구조, `data.yaml`, COCO8 전이 학습, 이미지·동영상·웹캠 실시간 탐지 | 10월 13일 |
 
 ---
 

@@ -1,8 +1,8 @@
 # 실무 프로젝트 1. Computer Vision과 Object Detection (YOLO 실습)
 
-> 인공지능 실무 프로젝트 1 정리 노트 — 2026. 09. 21
+> **인공지능 실무 프로젝트 정리 노트 (2026년 9월 22일 화요일 실습 내용)**
+> **📁 원본 파일**: `20260921DPLR.pptx` (강의 슬라이드), `0922실습.ipynb` (실습 노트북)
 > 다음 실습: [실무 프로젝트 2. YOLO 학습(Fine-tuning)과 응용](./06-YOLO-finetuning.md)
-> 원본: `20260921DPLR.pptx` (강의 슬라이드), `0922실습.ipynb` (실습 노트북)
 > 이미지 파일은 같은 폴더의 `AI-04-images/` 에 있다.
 
 ---
@@ -429,18 +429,18 @@ $$
 
 - **Google Colab** (노트북의 이미지 경로가 `/content/...` 인 것은 Colab의 기본 작업 폴더이기 때문)
 - 라이브러리: **Ultralytics** (YOLO 공식 패키지), Pillow(PIL), matplotlib
-- 모델: **`yolo11n.pt`** — YOLO **11** 번째 버전의 **n**ano(가장 작고 빠른) 모델
+- 모델: **`yolo11n.pt`** — YOLO **11** 번째 버전의 **n** ano(가장 작고 빠른) 모델
 - 입력 이미지: 자전거 탄 사람과 자동차가 있는 거리 사진 (폴더의 `bycycle.jpg`)
 
 **[보충] YOLO11 모델 크기**
 
 | 모델 | 크기 | 속도 | 정확도 |
 |---|---|---|---|
-| yolo11**n** (nano) | 가장 작음 | 가장 빠름 | 가장 낮음 |
-| yolo11**s** (small) | ↓ | ↓ | ↓ |
-| yolo11**m** (medium) | ↓ | ↓ | ↓ |
-| yolo11**l** (large) | ↓ | ↓ | ↓ |
-| yolo11**x** (extra large) | 가장 큼 | 가장 느림 | 가장 높음 |
+| yolo11 **n** (nano) | 가장 작음 | 가장 빠름 | 가장 낮음 |
+| yolo11 **s** (small) | ↓ | ↓ | ↓ |
+| yolo11 **m** (medium) | ↓ | ↓ | ↓ |
+| yolo11 **l** (large) | ↓ | ↓ | ↓ |
+| yolo11 **x** (extra large) | 가장 큼 | 가장 느림 | 가장 높음 |
 
 - 이 모델들은 **COCO 데이터셋**(80개 클래스)으로 미리 학습(**pretrained**)되어 있다. 실습 출력의 `names: {0: 'person', 1: 'bicycle', 2: 'car', ..., 79: 'toothbrush'}` 가 바로 그 80개 클래스 목록이다.
 - 파일 끝의 `-seg`, `-pose`, `-obb`, `-cls` 를 붙이면 분할·자세·회전 박스·분류 모델이 된다 (예: `yolo11n-seg.pt`).
