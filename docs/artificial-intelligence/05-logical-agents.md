@@ -1,7 +1,6 @@
 # Chapter 7. 논리적 에이전트 (Logical Agents)
 
-> 인공지능 강의 정리 노트
-> 원본: `AI-ch07.pdf` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 7장 기반)
+> 인공지능 강의 정리 노트  
 > 이전 장: [Chapter 3. 탐색](./03-search.md) · 다음 장: [Chapter 8. 일차 논리](./07-first-order-logic.md) · 관련 장: [2장. 지능형 에이전트](./02-intelligent-agents.md), [제4장. 전문가 시스템](./08-expert-systems.md)
 
 ---
@@ -513,7 +512,7 @@ OPERATOR PRECEDENCE : ¬, ∧, ∨, ⇒, ⇔      (높음 → 낮음)
 | ¬S | S가 **거짓** 일 때, 그리고 그때만 |
 | S₁ ∧ S₂ | S₁이 참 **그리고** S₂가 참 |
 | S₁ ∨ S₂ | S₁이 참 **또는** S₂가 참 |
-| S₁ ⇒ S₂ | S₁이 **거짓** 또는 S₂가 참 = S₁이 참이고 S₂가 거짓일 때**만 거짓** |
+| S₁ ⇒ S₂ | S₁이 **거짓** 또는 S₂가 참 = S₁이 참이고 S₂가 거짓일 때 **만 거짓** |
 | S₁ ⇔ S₂ | S₁ ⇒ S₂ 가 참 **그리고** S₂ ⇒ S₁ 이 참 (= 두 값이 **같을 때**) |
 
 **재귀적 평가 예** (위 모델: P₁,₂ = true, P₂,₂ = true, P₃,₁ = false)

@@ -1,9 +1,9 @@
 # Chapter 3. 탐색을 통한 문제 해결 (Solving Problems by Searching)
 
-> 인공지능 3번째 강의 정리 노트
-> 원본: `AI-ch03.pdf` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 3장 기반)
+> 인공지능 3번째 강의 정리 노트  
+> 이전 장: [Chapter 2. 지능형 에이전트](./02-intelligent-agents.md) · 다음 장: [Chapter 7. 논리적 에이전트](./05-logical-agents.md)
 >
-> *"한 번의 행동으로는 목표를 이룰 수 없을 때, 에이전트가 목표를 달성하는 **행동의 시퀀스** 를 어떻게 찾는지 살펴본다."*
+> "한 번의 행동으로는 목표를 이룰 수 없을 때, 에이전트가 목표를 달성하는 **행동의 시퀀스** 를 어떻게 찾는지 살펴본다."
 
 ---
 

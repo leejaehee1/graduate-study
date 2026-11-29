@@ -1,8 +1,7 @@
 # Chapter 8. 일차 논리 (First-Order Logic)
 
-> 인공지능 강의 정리 노트
-> 원본: `AI-ch08.pdf` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 8장 기반, 슬라이드 1~27쪽)
-> 이전 장: [Chapter 7. 논리적 에이전트](./05-logical-agents.md) · 함께 배운 장: [제4장. 전문가 시스템](./08-expert-systems.md) · 다음 장: [Chapter 10. 지식 표현](./09-knowledge-representation.md) · 시험 대비: [중간고사 대비](./midterm-review.md)
+> 인공지능 강의 정리 노트  
+> 이전 장: [Chapter 7. 논리적 에이전트](./05-logical-agents.md) · 함께 배운 장: [제04장. 전문가 시스템](./08-expert-systems.md) · 다음 장: [제05장. 지식 표현](./09-knowledge-representation.md) · 시험 대비: [중간고사 완벽 대비](./midterm-review.md)
 
 ---
 

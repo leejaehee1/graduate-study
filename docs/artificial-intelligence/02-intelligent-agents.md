@@ -1,7 +1,6 @@
 # Chapter 2. 지능형 에이전트 (Intelligent Agents)
 
 > **인공지능 강의 정리 노트 (2026년 9월 8일 화요일 수업 내용)**  
-> **📁 원본 파일**: `AI-ch02.pdf` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 2장 기반)  
 > 이전 장: [Chapter 1. 인공지능 개요](./01-introduction.md) · 다음 장: [Chapter 3. 탐색](./03-search.md)
 
 ---

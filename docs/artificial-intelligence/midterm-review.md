@@ -24,15 +24,15 @@
 
 ## 1. 시험 범위 7개 단원 한눈에 보기
 
-| 순서 | 단원 (강의 노트 링크) | 원본 자료 | 최우선 출제 키워드 |
-|---|---|---|---|
-| **1** | **[Chapter 1. 인공지능 개요](./01-introduction.md)** | `AI-ch01.pdf` | AI의 4가지 접근(Thinking/Acting × Humanly/Rationally), 튜링 테스트(6대 능력), 합리적 에이전트 |
-| **2** | **[Chapter 2. 지능형 에이전트](./02-intelligent-agents.md)** | `AI-ch02.pdf` | 에이전트 함수 vs 에이전트 프로그램, 합리성의 4요소, **PEAS**, 환경의 6가지 유형, 에이전트의 4대 구조 + 학습 에이전트 |
-| **3** | **[Chapter 3. 탐색](./03-search.md)** | `AI-ch03.pdf` | 문제 정의 4요소, 탐색 평가 4기준(완전성·최적성·시간·공간), 무정보 탐색(BFS·UCS·DFS·DLS·IDS), 휴리스틱 탐색(Greedy·**A\***, 허용성·일관성) |
-| **4** | **[Chapter 7. 논리적 에이전트](./05-logical-agents.md)** | `AI-ch07.pdf` | 지식 베이스(KB) + 추론 엔진, 선언적 접근(`Tell`/`Ask`), 구문(Syntax) vs 의미(Semantics), 모델($M(\alpha)$), **함의($\models$) vs 도출($\vdash$)**, 건전성(Soundness) vs 완전성(Completeness), 타당성·충족 가능성 |
-| **5** | **[Chapter 8. 일차 논리](./07-first-order-logic.md)** | `AI-ch08.pdf` | 객체·관계·함수, 존재론적·인식론적 개입, 항(Term) vs 원자 문장, **해석(Interpretation)**, 한정사($\forall + \Rightarrow$, $\exists + \land$), **DB 의미론(UNA·CWA·DC)**, 치환($\sigma$), **상황 미적분** 과 **프레임 문제·후속 상태 공리** |
-| **6** | **[제4장. 전문가 시스템](./08-expert-systems.md)** | `제4장 전문가 시스템.pptx` | GPS 한계와 MYCIN, 3대 구성 요소(KB·추론 엔진·UI), 데이터·정보·지식, 생성 규칙(`IF-THEN`), **장기 기억(규칙) vs 단기 기억(사실)**, **순방향 추론 vs 역방향 추론**, **충돌 해법 3가지** |
-| **7** | **[Chapter 10 (제5장). 지식 표현](./09-knowledge-representation.md)** | `제05장 지식표현.key`<br>(`p.21`까지!) | **온톨로지(어휘+이론)**, 상위 온톨로지(Things vs Stuff), 범주와 **실체화(Reification)**, `Disjoint`·`ExhaustiveDecomposition`·`Partition`, `PartOf`와 `Bunch`, **사건 미적분(6대 술어)**, 프로세스(부분 구간), 시간 구간(`Meet` 등), **유동체(Fluent)**, **시맨틱 네트워크**(상속·오버라이딩·사건 인스턴스 `Fly_17`) |
+| 순서 | 단원 (강의 노트 링크) | 최우선 출제 키워드 |
+|:---:|---|---|
+| **1** | **[Chapter 1. 인공지능 개요](./01-introduction.md)** | AI의 4가지 접근(Thinking/Acting × Humanly/Rationally), 튜링 테스트(6대 능력), 합리적 에이전트 |
+| **2** | **[Chapter 2. 지능형 에이전트](./02-intelligent-agents.md)** | 에이전트 함수 vs 에이전트 프로그램, 합리성의 4요소, **PEAS**, 환경의 6가지 유형, 에이전트의 4대 구조 + 학습 에이전트 |
+| **3** | **[Chapter 3. 탐색](./03-search.md)** | 문제 정의 4요소, 탐색 평가 4기준(완전성·최적성·시간·공간), 무정보 탐색(BFS·UCS·DFS·DLS·IDS), 휴리스틱 탐색(Greedy·**A\***, 허용성·일관성) |
+| **4** | **[Chapter 7. 논리적 에이전트](./05-logical-agents.md)** | 지식 베이스(KB) + 추론 엔진, 선언적 접근(`Tell`/`Ask`), 구문(Syntax) vs 의미(Semantics), 모델($M(\alpha)$), **함의($\models$) vs 도출($\vdash$)**, 건전성(Soundness) vs 완전성(Completeness), 타당성·충족 가능성 |
+| **5** | **[Chapter 8. 일차 논리](./07-first-order-logic.md)** | 객체·관계·함수, 존재론적·인식론적 개입, 항(Term) vs 원자 문장, **해석(Interpretation)**, 한정사($\forall + \Rightarrow$, $\exists + \land$), **DB 의미론(UNA·CWA·DC)**, 치환($\sigma$), **상황 미적분** 과 **프레임 문제·후속 상태 공리** |
+| **6** | **[제04장. 전문가 시스템](./08-expert-systems.md)** | GPS 한계와 MYCIN, 3대 구성 요소(KB·추론 엔진·UI), 데이터·정보·지식, 생성 규칙(`IF-THEN`), **장기 기억(규칙) vs 단기 기억(사실)**, **순방향 추론 vs 역방향 추론**, **충돌 해법 3가지** |
+| **7** | **[제05장. 지식 표현](./09-knowledge-representation.md)** | **온톨로지(어휘+이론)**, 상위 온톨로지(Things vs Stuff), 범주와 **실체화(Reification)**, `Disjoint`·`ExhaustiveDecomposition`·`Partition`, `PartOf`와 `Bunch`, **사건 미적분(6대 술어)**, 프로세스(부분 구간), 시간 구간(`Meet` 등), **유동체(Fluent)**, **시맨틱 네트워크**(상속·오버라이딩·사건 인스턴스 `Fly_17`) |
 
 ---
 
