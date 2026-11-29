@@ -1,10 +1,10 @@
-# Chapter 10 (제5장). 지식 표현 (Knowledge Representation)
+# 제05장. 지식 표현 (Knowledge Representation)
 
 > **인공지능 강의 정리 노트 (2026년 11월 3일 화요일 수업 내용)**  
-> **교재/자료**: `제05장 지식표현(강의)-변경.key` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 10장 기반, 슬라이드 1~25쪽)  
+> **📁 원본 파일**: `제05장 지식표현(강의)-변경.key` / `제05장 지식표현(강의)-변경.pptx` (`AI-ch10.pdf`, 슬라이드 1~25쪽)  
 > 📝 **수업 핵심 필기 (`p.3`)**: **"온톨로지란 어휘와 이론으로 지식을 표현하는 방법"**  
 > ⚠️ **중간고사 출제 범위**: 슬라이드 `p.21` 시맨틱 네트워크(`Fly_17` 인스턴스)까지  
-> 이전 장: [Chapter 8. 일차 논리](./07-first-order-logic.md) · [제4장. 전문가 시스템](./08-expert-systems.md) · 다음 장: [Chapter 11. 머신러닝 기초](./10-machine-learning-basics.md)
+> 이전 장: [제04장. 전문가 시스템](./08-expert-systems.md) · 다음 장: [제09장. 기계학습의 소개](./10-machine-learning-basics.md)
 
 ---
 

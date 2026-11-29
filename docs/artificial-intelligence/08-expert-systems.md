@@ -1,8 +1,8 @@
-# 제4장. 전문가 시스템 (Expert Systems)
+# 제04장. 전문가 시스템 (Expert Systems)
 
-> 인공지능 강의 정리 노트
-> 원본: `제4장 전문가 시스템.pptx` (슬라이드 1~31쪽)
-> 관련 장: [Chapter 7. 논리적 에이전트](./05-logical-agents.md) · [Chapter 8. 일차 논리](./07-first-order-logic.md) · 다음 장: [Chapter 10. 지식 표현](./09-knowledge-representation.md) · 시험 대비: [중간고사 대비](./midterm-review.md)
+> **인공지능 강의 정리 노트 (2026년 10월 27일 화요일 수업 내용)**  
+> **📁 원본 파일**: `제04장 전문가시스템(강의).pptx` (슬라이드 1~31쪽)  
+> 이전 장: [Chapter 8. 일차 논리](./07-first-order-logic.md) · 다음 장: [제05장. 지식 표현](./09-knowledge-representation.md) · 시험 대비: [중간고사 완벽 대비](./midterm-review.md)
 
 ---
 
