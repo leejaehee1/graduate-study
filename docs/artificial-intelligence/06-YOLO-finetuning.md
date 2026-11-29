@@ -37,6 +37,8 @@ PJ 2: 사전 학습된 yolo11n.pt ──[COCO8로 추가 학습]──▶ best.p
 | **데이터셋 구조** | YOLO에서 쓰이는 Dataset의 (저장) 구조 이해 |
 | **탐지 응용** | Image, video에서 detection |
 
+![실습 대상 샘플 이미지 (개와 자전거)](./AI-06-images/dog-bicycle-porch.jpg)
+
 ---
 
 ## 2. YOLO 데이터셋의 저장 구조

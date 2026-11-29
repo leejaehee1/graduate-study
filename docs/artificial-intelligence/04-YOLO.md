@@ -446,6 +446,25 @@ $$
 
 ### 6.2 실습 1: 설치부터 결과 보기까지
 
+슬라이드 원본의 **간결한 4줄 코드** 와 실습 노트북(Colab)의 **시각화 포함 코드** 두 가지 방식으로 실행할 수 있다.
+
+#### [방법 A] 슬라이드 원본 코드 (간결형)
+
+문자열 파일 경로(`"sample.jpg"`)를 모델에 바로 전달하여 한 번에 탐지하고 화면에 띄우는 방식이다.
+
+```python
+!pip install -q ultralytics     # ① YOLO 설치
+from ultralytics import YOLO
+
+model = YOLO("yolo11n.pt")     # ② 사전 학습된 모델 불러오기
+results = model("sample.jpg")  # ③ 이미지에서 객체 검출 (전처리 + 추론 + 후처리 일괄 수행)
+results[0].show()              # ④ 결과 확인 (박스가 그려진 이미지 팝업)
+```
+
+#### [방법 B] 실습 노트북(Colab) 코드 (PIL Image 및 시각화)
+
+Colab 환경에서 이미지를 직접 로드하여 확인하고 검출하는 방식이다.
+
 ```python
 # ① Ultralytics 설치 (Colab 셀에서 ! 는 터미널 명령 실행)
 !pip install -q ultralytics
@@ -481,13 +500,16 @@ results[0].show()
 |---|---|
 | `-q` | quiet, 설치 로그를 짧게 |
 | `YOLO("yolo11n.pt")` | `.pt` = PyTorch 가중치 파일. 로컬에 없으면 자동 다운로드 |
-| `model(image)` | 이미지 경로(문자열), PIL 이미지, numpy 배열, URL, 여러 이미지 리스트 모두 입력 가능 **[보충]** |
+| `model("sample.jpg")` | 이미지 경로(문자열), PIL 이미지, numpy 배열, URL, 여러 이미지 리스트 모두 입력 가능 **[보충]** |
 | `results` | **리스트** 다. 이미지 1장을 넣었으므로 `results[0]` 하나만 있음 |
-| `results[0].show()` | 박스가 그려진 이미지를 화면에 표시 |
+| `results[0].show()` | 박스와 클래스, 확신도가 그려진 이미지를 화면에 표시 |
 
-**실행 결과**
+**실행 결과 (입력 이미지와 검출 결과 비교)**
 
-![YOLO 검출 결과](AI-04-images/yolo_result.png)
+| 원본 입력 이미지 (`sample.jpg`) | YOLO 탐지 결과 (`results[0].show()`) |
+|:---:|:---:|
+| ![원본 입력 이미지](AI-04-images/sample.jpg) | ![YOLO 검출 결과](AI-04-images/yolo_result.png) |
+| 거리의 자전거 탄 사람과 승용차 | `person 0.88`, `bicycle 0.88`, `car 0.88` 검출 |
 
 ### 6.3 `results` 객체 살펴보기
 
