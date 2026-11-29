@@ -1,9 +1,10 @@
 # Chapter 10 (제5장). 지식 표현 (Knowledge Representation)
 
-> 인공지능 강의 정리 노트 (이번 학기 마지막 이론 진도)
-> 원본: `제05장 지식표현(강의)-변경.key` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 10장 기반, 슬라이드 1~25쪽)
-> ⚠️ **시험 범위 안내 (`p.21` 필기)**: **슬라이드 `p.21` 시맨틱 네트워크(`Fly_17` 인스턴스)까지가 11월 17일 중간고사 시험 범위** 이며, `p.22`~`p.25` 인터넷 쇼핑 월드 예제는 시험 범위 외(참고용)입니다.
-> 이전 장: [Chapter 8. 일차 논리](./07-first-order-logic.md) · [제4장. 전문가 시스템](./08-expert-systems.md) · 시험 대비: [인공지능 중간고사(이론) 완벽 대비](./midterm-review.md)
+> **인공지능 강의 정리 노트 (2026년 11월 3일 화요일 수업 내용)**  
+> **교재/자료**: `제05장 지식표현(강의)-변경.key` (Russell & Norvig, *Artificial Intelligence: A Modern Approach* 10장 기반, 슬라이드 1~25쪽)  
+> 📝 **수업 핵심 필기 (`p.3`)**: **"온톨로지란 어휘와 이론으로 지식을 표현하는 방법"**  
+> ⚠️ **중간고사 출제 범위**: 슬라이드 `p.21` 시맨틱 네트워크(`Fly_17` 인스턴스)까지  
+> 이전 장: [Chapter 8. 일차 논리](./07-first-order-logic.md) · [제4장. 전문가 시스템](./08-expert-systems.md) · 다음 장: [Chapter 11. 머신러닝 기초](./10-machine-learning-basics.md)
 
 ---
 

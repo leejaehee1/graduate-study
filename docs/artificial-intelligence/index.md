@@ -14,8 +14,8 @@
 | [Chapter 7. 논리적 에이전트](./05-logical-agents.md) | 지식 기반 에이전트(`Tell`/`Ask`), 웜푸스 세계, 명제 논리, 함의($\models$)·도출($\vdash$), 건전성·완전성 |
 | [Chapter 8. 일차 논리 (First-Order Logic)](./07-first-order-logic.md) | 객체·관계·함수, 존재론적·인식론적 개입, 모델과 해석, 한정사($\forall, \exists$), DB 의미론(UNA·CWA·DC), 상황 미적분·프레임 문제 |
 | [제4장. 전문가 시스템 (Expert Systems)](./08-expert-systems.md) | 생성 규칙(`IF-THEN`), 장기 기억(규칙)·단기 기억(사실), 순방향·역방향 추론, 충돌 해법 3가지 |
-| [Chapter 10 (제5장). 지식 표현](./09-knowledge-representation.md) | 온톨로지(어휘·이론), 범주와 실체화(Reification), `Disjoint`·`Partition`, `PartOf`·`Bunch`, 사건 미적분(6대 술어), 시간 구간·유동체, 시맨틱 네트워크(`p.21`까지) |
-| [Chapter 11. 머신러닝 기초](./10-machine-learning-basics.md) | 머신러닝 정의(TPE), 체커 게임 설계 4단계(훈련경험·타깃함수·선형모델·LMS 가중치 갱신) |
+| [Chapter 10 (제5장). 지식 표현](./09-knowledge-representation.md) | 온톨로지(어휘·이론), 범주와 실체화(Reification), `Disjoint`·`Partition`, 사건 미적분, 시맨틱 네트워크 (11/3 수업) |
+| [Chapter 11. 머신러닝 기초](./10-machine-learning-basics.md) | 머신러닝 정의(TPE), 체커 게임 설계 4단계(훈련경험·타깃함수·선형모델·LMS 가중치 갱신) (11/24 수업) |
 
 ### 실무 프로젝트 (실습)
 
