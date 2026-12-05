@@ -3,7 +3,7 @@
 > 한양대학교 공학대학원 컴퓨터특론\
 > 교재: *밑바닥부터 만들면서 배우는 LLM* (Build a Large Language Model From Scratch) — Ch 5 전반부 (5.1 ~ 5.2)\
 > 자료: `8장_요약본.pdf` (7p) + `8장_실습.ipynb` 통합 정리\
-> 이전 장: [6장. GPT 구성 요소](./06-gpt_components.md) · [7장. 트랜스포머 블록과 GPT 완성](./07-transformer_block_gpt.md)
+> 이전 장: [6장. GPT 구성 요소](./06-gpt_components.md) · [7장. 트랜스포머 블록과 GPT 완성](./07-transformer_block_gpt.md) · 다음 장: [9장. 디코딩 전략과 가중치 로드](./09-decoding_weights.md)
 >
 > 💡 요약본(7p)의 모든 개념·수식·표·원본 도식과 실습 노트북(`8장_실습.ipynb`)의 전체 코드·실행 결과를 빠짐없이 통합 정리했습니다. 이해를 돕는 부연 설명은 **[보충]** 표기로 구분했습니다.
 
