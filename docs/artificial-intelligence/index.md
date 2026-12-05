@@ -1,6 +1,6 @@
 # 인공지능
 
-인공지능 과목 학습 내용을 정리합니다. 교재 *Artificial Intelligence: A Modern Approach* (Russell & Norvig) 기반의 **이론 강의** 와 YOLO를 이용한 **실무 프로젝트(실습)** 로 구성되어 있습니다.
+인공지능 과목 학습 내용을 정리합니다. 교재 *Artificial Intelligence: A Modern Approach* (Russell & Norvig) 기반의 **이론 강의** 와 YOLO · NLP · LLM을 다루는 **실무 프로젝트(실습)** 로 구성되어 있습니다.
 
 ## 목차
 
@@ -23,6 +23,8 @@
 |---|---|:---:|
 | [실무 프로젝트 1. Computer Vision과 Object Detection](./04-YOLO.md) | CNN·풀링, YOLO 구조, Bounding Box, IoU·mAP, 사전 학습 모델 객체 탐지 실습 | 9월 22일 |
 | [실무 프로젝트 2. YOLO 학습(Fine-tuning)과 응용](./06-YOLO-finetuning.md) | YOLO 데이터셋 구조, `data.yaml`, COCO8 전이 학습, 이미지·동영상·웹캠 실시간 탐지 | 10월 13일 |
+| [실무 프로젝트 3. NLP 기초 — 토큰화, 임베딩과 BERT Attention 분석](./11-nlp-basics.md) | 자연어 처리 파이프라인, 토큰화(단어·서브워드), 불용어·형태소, 임베딩, BERT Attention 히트맵 실습 | 11월 10일 |
+| [실무 프로젝트 4. Attention & LLM — Self-Attention과 Custom LLM](./12-attention-llm.md) | Scaled Dot-Product Attention 계산, BERT vs GPT, Causal Attention, LLM 4대 활용 기법, Qwen2.5 Prompt Engineering 실습 | 12월 1일 |
 
 ---
 
@@ -31,9 +33,9 @@
 | 항목 | 내용 |
 |---|---|
 | **시험일** | **🔥 2026-12-15(화)** |
-| **출제 범위** | **실습 전 범위 (실무 프로젝트 1·2 등)** ※ 이론 미출제, 실습 100% 출제 |
-| **특징 및 대비** | • YOLO 및 컴퓨터 비전 핵심 원리, 모델 학습(Fine-tuning), 추론 코드 실습<br>• 다음 주 화요일 수업 시간에 교수님께서 **시험 예상 문제를 전체적으로 공지 및 설명** 해 주실 예정입니다. (공지 즉시 반영) |
-| **대비 자료** | **[실무 프로젝트 1 (YOLO 기초)](./04-YOLO.md)** · **[실무 프로젝트 2 (YOLO 응용)](./06-YOLO-finetuning.md)** |
+| **출제 범위** | **실습 전 범위 (실무 프로젝트 1 ~ 4 전체)** ※ 이론 미출제, 실습 100% 출제 |
+| **특징 및 대비** | • Computer Vision(CNN·Pooling·YOLO·IoU/mAP·Fine-tuning) + NLP(토큰화·불용어·형태소·임베딩·BERT Attention) + LLM(Self-Attention 수식·BERT vs GPT·Causal Attention·4대 활용법·Qwen2.5 Prompt Engineering) |
+| **대비 자료** | **[실무 프로젝트 1 (YOLO 기초)](./04-YOLO.md)** · **[실무 프로젝트 2 (YOLO 응용)](./06-YOLO-finetuning.md)** · **[실무 프로젝트 3 (NLP 기초)](./11-nlp-basics.md)** · **[실무 프로젝트 4 (Attention & LLM)](./12-attention-llm.md)** |
 
 ---
 

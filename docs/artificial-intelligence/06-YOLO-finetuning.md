@@ -1,7 +1,7 @@
 # 실무 프로젝트 2. YOLO 학습(Fine-tuning)과 응용 — 이미지·영상 탐지
 
 > **인공지능 실무 프로젝트 정리 노트 (2026년 10월 13일 화요일 실습 내용)**  
-> 이전 실습: [실무 프로젝트 1. Computer Vision과 Object Detection (YOLO 실습)](./04-YOLO.md)
+> 이전 실습: [실무 프로젝트 1. Computer Vision과 Object Detection (YOLO 실습)](./04-YOLO.md) · 다음 실습: [실무 프로젝트 3. NLP 기초](./11-nlp-basics.md)
 
 ---
 
