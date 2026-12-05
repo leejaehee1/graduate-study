@@ -3,7 +3,7 @@
 > 한양대학교 공학대학원 컴퓨터공학 - Computer Network\
 > 원본: `ch05. Internet Layer.pdf` (전체 27쪽 중 후반부)\
 > 학습 범위: **p.10 ~ p.27 — Routing Table · Routing 실습(`route print`, `ping`, `arp`) · Routing Information Processing · 2. Congestion Control · Review(Q1~Q5)**\
-> 이전 노트: [Chapter 5 (Part 1). Internet Layer (p.1 ~ p.9)](./05-internet-layer.md) · [Chapter 4. Network Access Layer](./04-network-access-layer.md)
+> 이전 노트: [Chapter 5 (Part 1). Internet Layer (p.1 ~ p.9)](./05-internet-layer.md) · [Chapter 4. Network Access Layer](./04-network-access-layer.md) · 다음 장: [Chapter 6. IP (Internet Protocol)](./06-ip.md)
 >
 > 💡 앞선 [05-internet-layer.md](./05-internet-layer.md)가 중간고사 범위(p.1 ~ p.9)를 다루었다면, 이 문서는 중간고사 이후 진도인 **p.10부터 끝(p.27)까지** 를 빠짐없이 정리한 후반부 노트다. 특히 p.3 교수님 메모(**"기말은 수식을 증명할 수 있어야 한다"**)에 대비하여 p.21 **토큰 버킷 최대 버스트 시간($S$) 공식 유도 및 계산 과정** 을 상세히 수록했다.
 

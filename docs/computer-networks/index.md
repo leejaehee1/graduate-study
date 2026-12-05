@@ -12,6 +12,29 @@
 | [4장. Network Access Layer](./04-network-access-layer.md) | 토폴로지, IEEE 802, MAC/LLC, CSMA/CD·CA, 토큰, 도메인 |
 | [5장. Internet Layer](./05-internet-layer.md) | 네트워크 계층 기능, 연결형/비연결형, 라우팅 (p.9까지) |
 | [5장 (Part 2). Internet Layer — 후반부](./05-internet-layer-part2.md) | 라우팅 테이블, 실습(`route print`·`ping`·`arp`), 라우팅 정보 처리, 혼잡 제어·트래픽 성형·ECN (p.10~27) |
+| [6장. IP (Internet Protocol)](./06-ip.md) | 최단 경로·벨만-포드·RIP, IP 4대 특징, IPv4 헤더·단편화 계산, 주소 클래스, **DHCP (DORA)** |
+| [7장. Transport Layer](./07-transport-layer.md) | 전송 계층 신뢰성, **TCP 헤더(Data Offset·Checksum)**, 제어 플래그·ECN, Well-known 포트, 3-Way/4-Way Handshake |
+| [8장. Upper Layers (Application)](./08-upper-layers.md) | OSI 상위 3계층(Session·Presentation·Application), 동기화·ASN.1·압축(RLE/손실·무손실), **Stateful vs Stateless** |
+| [9장. Hands-on Application Protocols](./09-hands-on-application-protocols.md) | Socket(`IP + Port`), OS 소켓 시스템 콜 5종과 Java 클래스 매핑, TCP(스트림) vs UDP(데이터그램) 통신 흐름 |
+| [10장. Wireshark 1](./10-wireshark-1.md) | Wireshark 설치·표시 필터 문법, UDP-Lite 체크섬(1의 보수 검증), **ARP/RARP 패킷 및 Opcode(1~4)** |
+| [11장. Checksum & Server-Client](./11-checksum-server-client.md) | 16비트 인터넷 체크섬(1의 보수 합·End-around carry), Java TCP `EchoServer` · `EchoClient` · `MultiThreadEchoServer` |
+| [12장. Wireshark 2](./12-wireshark-2.md) | Java Echo 루프백 패킷 캡처, TCP 3-Way Handshake, **데이터 전송 4단계(PSH/ACK·Seq/Ack)**, `RST` vs 4-Way 종료 |
+| [13장. Cyber Security](./13-cyber-security.md) | 보안 위협(CIA), 치환·전치 암호, 대칭키(DES/3DES/AES) vs 비대칭키(RSA), **하이브리드 대칭키 교환 4단계**, 전자서명·방화벽 |
+
+---
+
+## 🎯 기말고사 핵심 출제 포인트 (수업 필기 종합)
+
+| 중요도 | 주제 | 핵심 암기 · 서술 포인트 | 복습할 곳 |
+|:---:|---|---|---|
+| **★★★** | **TCP 헤더 구조** | `Data Offset` 계산 (`0101`=20B ~ `1111`=60B), `Checksum` 은 `header + data` 전체 검증, 제어 플래그 6개 + ECN(`ECE`/`CWR`), Well-known 포트 | [7장](./07-transport-layer.md) |
+| **★★** | **DHCP (DORA)** | **DORA 4단계 시퀀스 그림** (`TI`, `YIP`, `CIP`, `SIP`) 직접 작성, UDP 포트 (서버 `67`, 클라이언트 `68`) | [6장](./06-ip.md) |
+| **★** | **벨만-포드 · RIP · IP 단편화** | 벨만-포드 최단 거리 계산, RIP 업데이트 3원칙, IP 4대 특징(헤더만 체크섬), MTU 기반 8바이트 단위 Offset 계산 | [6장](./06-ip.md) |
+| **★** | **Stateful vs Stateless** | 상태 정보 관리 그림 기반 각각의 **동작 방식 · 장점 · 단점** 비교 서술 | [8장](./08-upper-layers.md) |
+| **★** | **소켓 시스템 콜 · ARP Opcode · 데이터 전송 4단계** | OS 소켓 콜↔Java 매핑, 체크섬(1의 보수), ARP/RARP Opcode(1~4), Wireshark 데이터 전송 4단계(`PSH/ACK` · `Seq`/`Ack`) | [9장](./09-hands-on-application-protocols.md) · [10장](./10-wireshark-1.md) · [11장](./11-checksum-server-client.md) · [12장](./12-wireshark-2.md) |
+| **★** | **RSA 하이브리드 대칭키 교환 4단계** | 수신자 공개키(`RP`)로 대칭키 암호화 → 수신자만 보유한 비공개키(`RS`)로 복호화하는 4단계 | [13장](./13-cyber-security.md) |
+
+> 💡 시험 제외 메모: [7장](./07-transport-layer.md) **슬라이딩 윈도우(Sliding Window)** ("한번 찾아서만 봐라. 시험에 안 나온다.")
 
 ---
 
