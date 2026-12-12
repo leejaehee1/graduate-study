@@ -19,7 +19,8 @@
 | [10장. Wireshark 1](./10-wireshark-1.md) | Wireshark 설치·표시 필터 문법, UDP-Lite 체크섬(1의 보수 검증), **ARP/RARP 패킷 및 Opcode(1~4)** |
 | [11장. Checksum & Server-Client](./11-checksum-server-client.md) | 16비트 인터넷 체크섬(1의 보수 합·End-around carry), Java TCP `EchoServer` · `EchoClient` · `MultiThreadEchoServer` |
 | [12장. Wireshark 2](./12-wireshark-2.md) | Java Echo 루프백 패킷 캡처, TCP 3-Way Handshake, **데이터 전송 4단계(PSH/ACK·Seq/Ack)**, `RST` vs 4-Way 종료 |
-| [13장. Cyber Security](./13-cyber-security.md) | 보안 위협(CIA), 치환·전치 암호, 대칭키(DES/3DES/AES) vs 비대칭키(RSA), **하이브리드 대칭키 교환 4단계**, 전자서명·방화벽 |
+| [13장. Cyber Security](./13-cyber-security.md) | 보안 위협(CIA), 치환·전치 암호, 대칭키(DES/3DES/AES) vs 비대칭키(RSA), **하이브리드 대칭키 교환 4단계 · HTTPS 5단계**, 전자서명·방화벽(3·4계층 vs 7계층) |
+| [14장. Cloud & Streaming & IoT & Future Tech](./14-cloud-streaming-iot.md) | **IaaS·PaaS·SaaS**, 가상화(Hypervisor vs **Docker**), Streaming·Codec·RTP·**ABS**·CDN, IoT **MQTT(Pub/Sub)**·Edge Computing·6G·Starlink |
 
 ---
 
@@ -29,10 +30,12 @@
 |:---:|---|---|---|
 | **★★★** | **TCP 헤더 구조** | `Data Offset` 계산 (`0101`=20B ~ `1111`=60B), `Checksum` 은 `header + data` 전체 검증, 제어 플래그 6개 + ECN(`ECE`/`CWR`), Well-known 포트 | [7장](./07-transport-layer.md) |
 | **★★** | **DHCP (DORA)** | **DORA 4단계 시퀀스 그림** (`TI`, `YIP`, `CIP`, `SIP`) 직접 작성, UDP 포트 (서버 `67`, 클라이언트 `68`) | [6장](./06-ip.md) |
+| **★★** | **IaaS · PaaS · SaaS & 가상화(Docker)** | **"IaaS, PaaS, SaaS 설명하라 시험에 나온다"** (제공 범위·대표 사례 비교), 가상화 질문 시 **Docker(컨테이너)** 중심 서술 | [14장](./14-cloud-streaming-iot.md) |
 | **★** | **벨만-포드 · RIP · IP 단편화** | 벨만-포드 최단 거리 계산, RIP 업데이트 3원칙, IP 4대 특징(헤더만 체크섬), MTU 기반 8바이트 단위 Offset 계산 | [6장](./06-ip.md) |
 | **★** | **Stateful vs Stateless** | 상태 정보 관리 그림 기반 각각의 **동작 방식 · 장점 · 단점** 비교 서술 | [8장](./08-upper-layers.md) |
 | **★** | **소켓 시스템 콜 · ARP Opcode · 데이터 전송 4단계** | OS 소켓 콜↔Java 매핑, 체크섬(1의 보수), ARP/RARP Opcode(1~4), Wireshark 데이터 전송 4단계(`PSH/ACK` · `Seq`/`Ack`) | [9장](./09-hands-on-application-protocols.md) · [10장](./10-wireshark-1.md) · [11장](./11-checksum-server-client.md) · [12장](./12-wireshark-2.md) |
-| **★** | **RSA 하이브리드 대칭키 교환 4단계** | 수신자 공개키(`RP`)로 대칭키 암호화 → 수신자만 보유한 비공개키(`RS`)로 복호화하는 4단계 | [13장](./13-cyber-security.md) |
+| **★** | **RSA 하이브리드 교환 4단계 · HTTPS 5단계 · 방화벽** | 수신자 공개키(`RP`)로 **세션키(대칭키)** 암호화 → 비공개키(`RS`) 복호화 후 AES 통신(HTTPS 5단계), 방화벽(라우터 3·4계층 vs 프록시 7계층) | [13장](./13-cyber-security.md) |
+| **★** | **ABS (Adaptive Bitrate Streaming) · CDN · MQTT · Edge** | 네트워크 대역폭에 따른 **ABS 자동 화질 제어(지하철 터널 사례)**, CDN(넷플릭스 OCA), MQTT(Broker·Pub/Sub), 자율주행 Edge Computing | [14장](./14-cloud-streaming-iot.md) |
 
 > 💡 시험 제외 메모: [7장](./07-transport-layer.md) **슬라이딩 윈도우(Sliding Window)** ("한번 찾아서만 봐라. 시험에 안 나온다.")
 
