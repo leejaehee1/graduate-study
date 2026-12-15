@@ -28,14 +28,20 @@
 
 ---
 
-## 🎯 기말고사 (실습)
+## 기말고사 (실습)
+
+> ✅ **2026-12-15(화) 기말고사 완료** (범위: 실무 프로젝트 1 ~ 4 전체)
+
+<details><summary>📋 지난 기말고사 범위 및 대비 자료 보기</summary>
 
 | 항목 | 내용 |
 |---|---|
-| **시험일** | **🔥 2026-12-15(화)** |
+| **시험일** | **2026-12-15(화)** 완료 |
 | **출제 범위** | **실습 전 범위 (실무 프로젝트 1 ~ 4 전체)** ※ 이론 미출제, 실습 100% 출제 |
 | **특징 및 대비** | • Computer Vision(CNN·Pooling·YOLO·IoU/mAP·Fine-tuning) + NLP(토큰화·불용어·형태소·임베딩·BERT Attention) + LLM(Self-Attention 수식·BERT vs GPT·Causal Attention·4대 활용법·Qwen2.5 Prompt Engineering) |
-| **대비 자료** | **[실무 프로젝트 1 (YOLO 기초)](./04-YOLO.md)** · **[실무 프로젝트 2 (YOLO 응용)](./06-YOLO-finetuning.md)** · **[실무 프로젝트 3 (NLP 기초)](./11-nlp-basics.md)** · **[실무 프로젝트 4 (Attention & LLM)](./12-attention-llm.md)** |
+| **대비 자료** | [실무 프로젝트 1 (YOLO 기초)](./04-YOLO.md) · [실무 프로젝트 2 (YOLO 응용)](./06-YOLO-finetuning.md) · [실무 프로젝트 3 (NLP 기초)](./11-nlp-basics.md) · [실무 프로젝트 4 (Attention & LLM)](./12-attention-llm.md) |
+
+</details>
 
 ---
 
