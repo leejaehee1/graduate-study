@@ -37,9 +37,9 @@
 | 항목 | 내용 |
 |---|---|
 | **시험일** | **2026-12-15(화)** 완료 |
-| **출제 범위** | **실습 전 범위 (실무 프로젝트 1 ~ 4 전체)** ※ 이론 미출제, 실습 100% 출제 |
-| **특징 및 대비** | • Computer Vision(CNN·Pooling·YOLO·IoU/mAP·Fine-tuning) + NLP(토큰화·불용어·형태소·임베딩·BERT Attention) + LLM(Self-Attention 수식·BERT vs GPT·Causal Attention·4대 활용법·Qwen2.5 Prompt Engineering) |
-| **대비 자료** | [실무 프로젝트 1 (YOLO 기초)](./04-YOLO.md) · [실무 프로젝트 2 (YOLO 응용)](./06-YOLO-finetuning.md) · [실무 프로젝트 3 (NLP 기초)](./11-nlp-basics.md) · [실무 프로젝트 4 (Attention & LLM)](./12-attention-llm.md) |
+| **출제 범위** | **실습 전 범위 (실무 프로젝트 1 ~ 4 전체)** ※ 이론 미출제, 실습 100% 출제 (총 **8문제 중 5문제 힌트 공개**) |
+| **공개 힌트 5선** | • YOLO 평가 지표(`IoU` · `mAP`) · 실습 코드(YOLO 학습/하이퍼파라미터, 토큰화 코드) · YOLO 파일구조 & `YOLO11n` 구조(Backbone/Neck/Head) · **Self-Attention Output 가중치 계산** |
+| **대비 자료** | **[기말고사 범위 및 핵심 정리 (공개 힌트 · 계산 공식 · 실습 코드)](./final-review.md)** · [실무 프로젝트 1](./04-YOLO.md) · [2](./06-YOLO-finetuning.md) · [3](./11-nlp-basics.md) · [4](./12-attention-llm.md) |
 
 </details>
 
