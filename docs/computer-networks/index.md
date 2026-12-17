@@ -46,30 +46,29 @@
 
 > ✅ **2026-10-22(목) 중간고사 완료** (범위: 1장 ~ 5장 p.9 정적·동적 라우팅까지)
 
-<details><summary>📋 지난 중간고사 출제 메모 및 복습 범위 펼치기</summary>
+<details><summary>📋 지난 중간고사 출제 힌트 및 복습 범위 펼치기</summary>
 
 | 항목 | 내용 |
 |---|---|
-| **시험일** | **2026-10-22(목)** 완료 · 메모상 "40분에 시험 시작" |
-| **범위** | **1장 ~ 5장** (5장은 p.9 정적·동적 라우팅까지) |
-| **문항** | 메모마다 다름 — p.1 "단답식 10개 + 서술형 6문항" / p.9 "6~7문제(단답식 3, 서술형 3~4)" |
-| **출제 메모 정리** | [5장 0절. 중간고사 대비](./05-internet-layer.md#_0-중간고사-대비-p-1-p-2-수업-메모) — 교수님이 알려 주신 단답식·서술형 목록과 답의 방향 |
+| **시험일** | **2026-10-22(목)** 완료 |
+| **범위** | **1장 ~ 5장 전반부** (5장 p.9 정적·동적 라우팅까지) |
+| **문항 구성** | 단답식 + 서술형 혼합 (메모 기준 6~7문제 또는 단답식 10 · 서술형 6 후보) |
 
-**출제 메모에 나온 주제와 복습할 곳**
+**교수님 출제 힌트 핵심 요약**
 
-| 주제 | 형식 | 복습할 곳 |
-|---|---|---|
-| 네트워크 3요소 (Node · Link · Protocol)와 연동 방식 | 단답 · 서술 | [2장](./02-network-concepts.md) |
-| OSI 7계층 vs TCP/IP, 계층화의 목적·이점, 전송 계층 PDU | 단답 · 서술 | [2장](./02-network-concepts.md) |
-| TCP/IP 설계자(Vint Cerf · Bob Kahn) 관련 O/X | 단답 | [2장](./02-network-concepts.md) |
-| 토폴로지 6가지 구조·장단점 (★★★ 출제 확정) | 서술 2~3줄 | [4장 3절](./04-network-access-layer.md#_3-network-topologies-★★★-p-4) |
-| IEEE 802 번호, LLC / MAC, Hub L1 · Switch L2 | 단답 | [4장 4~6절](./04-network-access-layer.md#_4-network-protocol과-ieee-802-p-5) |
-| CSMA/CD 3단계, 이더넷 vs 토큰 버스 | 서술 | [4장 9·12절](./04-network-access-layer.md#_12-csma-cd-동작-p-18) |
-| CSMA/CA, RTS/CTS 신호 타이밍 | 단답 | [4장 13절](./04-network-access-layer.md#_13-csma-ca-—-무선-lan-p-19) |
-| Review 숙제: MAC 주소(ARP/RARP), IPv6 128 bits | 단답 | [4장 14절](./04-network-access-layer.md#_14-review-—-숙제-시험에-나올-수-있음-p-20-p-21) |
-| 라우팅 테이블의 역할, HELLO / ECHO 패킷 | 단답 · 서술 | [5장](./05-internet-layer.md) |
-| 흐름 제어 vs 혼잡 제어 | 서술 | [5장 0.6절](./05-internet-layer.md#_0-6-보충-흐름-제어-vs-혼잡-제어) |
+| 주제 | 형식 | 핵심 답안 포인트 | 복습할 곳 |
+|---|---|---|---|
+| **네트워크 3요소** | 단답 · 서술 | **Node · Link · Protocol** 및 상호 연동 동작 방식 | [2장](./02-network-concepts.md) |
+| **OSI 7계층 vs TCP/IP · PDU** | 단답 · 서술 | 계층화 이점(**표준화 · 단순화 · 상호 독립성**), 전송 계층 PDU = **Segment** | [2장](./02-network-concepts.md) |
+| **TCP/IP 설계자 O/X** | 단답 | **Vint Cerf · Bob Kahn** (WWW 창시자 Tim Berners-Lee와 구분) | [2장](./02-network-concepts.md) |
+| **토폴로지 6가지 (★★★)** | 서술 | 6가지 구조 및 장단점 (2~3줄 요약) | [4장 3절](./04-network-access-layer.md#_3-network-topologies-★★★-p-4) |
+| **IEEE 802 · LLC/MAC · 장비** | 단답 | `802.3` Ethernet / `802.4` Token Bus / `802.5` Token Ring / `802.11` 무선 LAN · 상위 **LLC** / 하위 **MAC** · **Hub(L1)** / **Switch(L2)** · 캐스케이딩 장비(허브·스위치) | [4장 4~6절](./04-network-access-layer.md#_4-network-protocol과-ieee-802-p-5) |
+| **CSMA/CD vs 토큰 버스** | 서술 | CSMA/CD 3단계(**Carrier Sensing → Multiple Access → Collision Detection**), Token Bus = Physical Bus + Logical Ring(충돌 원천 차단) | [4장 9·12절](./04-network-access-layer.md#_12-csma-cd-동작-p-18) |
+| **CSMA/CA 신호 타이밍** | 단답 | 무선 LAN 충돌 회피 순서: **`RTS → CTS → DATA → ACK`** | [4장 13절](./04-network-access-layer.md#_13-csma-ca-—-무선-lan-p-19) |
+| **Review 숙제 (MAC / IPv6)** | 단답 | 새 컴퓨터 MAC 주소(`ARP`/`RARP`), IPv6가 **128 bits** 인 이유 | [4장 14절](./04-network-access-layer.md#_14-review-—-숙제-시험에-나올-수-있음-p-20-p-21) |
+| **라우팅 테이블 · HELLO / ECHO** | 단답 · 서술 | 라우팅 테이블 = 최적 경로 이정표(`Destination`, `Next Hop`), **HELLO**(이웃 확인) · **ECHO**(전송 지연 시간 측정) | [5장 5·7절](./05-internet-layer.md#_5-routing-분류와-라우터-초기화-p-8) |
+| **흐름 제어 vs 혼잡 제어** | 서술 | **흐름 제어**(송수신 1:1, 수신자 버퍼 보호) vs **혼잡 제어**(네트워크 전체 수용 능력 관리, 재전송 악순환 방지) | [5장 12절](./05-internet-layer.md#_12-congestion-control과-flow-control-비교-p-16-p-17) |
 
-> 출제 제외: 토큰 버킷, 계층적인 전달 순서
+> 💡 중간고사 출제 제외 메모: 토큰 버킷, 계층적인 전달 순서
 
 </details>
