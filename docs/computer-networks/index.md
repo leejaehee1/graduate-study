@@ -12,8 +12,7 @@
 | [2장. Network Concepts](./02-network-concepts.md) | 네트워크 3요소, OSI 7계층과 TCP/IP, PDU와 캡슐화 |
 | [3장. Network Technologies](./03-network-technologies.md) | 인터페이스, 프로토콜, 표준화, 전송 매체, DNS |
 | [4장. Network Access Layer](./04-network-access-layer.md) | 토폴로지, IEEE 802, MAC/LLC, CSMA/CD·CA, 토큰, 도메인 |
-| [5장. Internet Layer](./05-internet-layer.md) | 네트워크 계층 기능, 연결형/비연결형, 라우팅 (p.9까지) |
-| [5장 (Part 2). Internet Layer — 후반부](./05-internet-layer-part2.md) | 라우팅 테이블, 실습(`route print`·`ping`·`arp`), 라우팅 정보 처리, 혼잡 제어·트래픽 성형·ECN (p.10~27) |
+| [5장. Internet Layer](./05-internet-layer.md) | 네트워크 계층 기능, 연결형/비연결형, 라우팅·라우팅 테이블·실습(`route print`·`ping`·`arp`), 혼잡 제어·트래픽 성형·ECN |
 | [6장. IP (Internet Protocol)](./06-ip.md) | 최단 경로·벨만-포드·RIP, IP 4대 특징, IPv4 헤더·단편화 계산, 주소 클래스, **DHCP (DORA)** |
 | [7장. Transport Layer](./07-transport-layer.md) | 전송 계층 신뢰성, **TCP 헤더(Data Offset·Checksum)**, 제어 플래그·ECN, Well-known 포트, 3-Way/4-Way Handshake |
 | [8장. Upper Layers (Application)](./08-upper-layers.md) | OSI 상위 3계층(Session·Presentation·Application), 동기화·ASN.1·압축(RLE/손실·무손실), **Stateful vs Stateless** |
